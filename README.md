@@ -1,4 +1,4 @@
-# Anonymous reproducibility artifact
+# Reproducibility Artifact
 
 This artifact supports the quantitative analyses reported in the
 manuscript **Early Prediction of Visual Front-End Degradation from
