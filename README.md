@@ -51,8 +51,3 @@ Raw rosbags and raw image frames are not included because of size and privacy
 constraints. They can be supplied to reviewers through the conference's
 supplementary-file or secure-transfer mechanism when requested.
 
-## Anonymous repository note
-
-The repository containing this artifact should remain anonymous during review.
-The public archival repository, author information, and permanent DOI should
-be added only after the review decision.
