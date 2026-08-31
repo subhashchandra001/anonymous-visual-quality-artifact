@@ -1,6 +1,6 @@
 # Anonymous reproducibility artifact
 
-This double-blind artifact supports the quantitative analyses reported in the
+This artifact supports the quantitative analyses reported in the
 manuscript **Early Prediction of Visual Front-End Degradation from
 Proprioceptive Disturbance**. It contains only de-identified processed data,
 analysis programs, generated numerical outputs, and paper figures. It contains
