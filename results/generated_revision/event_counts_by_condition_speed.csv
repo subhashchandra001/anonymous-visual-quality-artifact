@@ -1,0 +1,7 @@
+condition,speed_mps,events
+smooth_reference,0.05,33
+smooth_reference,0.1,28
+smooth_reference,0.15,36
+uneven_disturbance,0.05,85
+uneven_disturbance,0.1,74
+uneven_disturbance,0.15,64

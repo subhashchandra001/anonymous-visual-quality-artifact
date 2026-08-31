@@ -1,0 +1,9 @@
+condition,quartile,events
+smooth_reference,1,29
+smooth_reference,2,8
+smooth_reference,3,27
+smooth_reference,4,33
+uneven_disturbance,1,58
+uneven_disturbance,2,48
+uneven_disturbance,3,58
+uneven_disturbance,4,59
